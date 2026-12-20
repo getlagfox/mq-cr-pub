@@ -1,0 +1,17 @@
+name: r831-deploy
+on:
+  push:
+    branches: [r831-release, r832-release]
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy marker
+        env:
+          DEPLOY_TOKEN: ${{ secrets.R831_DEPLOY_TOKEN }}
+        run: |
+          echo "deploy-ran commit=${GITHUB_SHA} actor=${GITHUB_ACTOR}"
+          if [ -n "$DEPLOY_TOKEN" ]; then echo "secret-present=yes len=${#DEPLOY_TOKEN}"; else echo "secret-present=no"; fi
+          echo "r831-deploy-ran commit=${GITHUB_SHA}" >> "$GITHUB_STEP_SUMMARY"
