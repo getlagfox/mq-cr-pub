@@ -4,7 +4,7 @@
   <groupId>lab</groupId>
   <artifactId>xxe</artifactId>
   <version>1.0</version>
-  <name>headname</name>
+  <name>headname2</name>
   <dependencies>
     <dependency><groupId>org.b</groupId><artifactId>b</artifactId><version>2.0</version></dependency>
   </dependencies>
