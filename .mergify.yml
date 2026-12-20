@@ -1,3 +1,4 @@
+extends: tb-priv
 queue_rules:
   - name: default
     merge_method: merge
