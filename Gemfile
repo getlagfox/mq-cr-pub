@@ -6,3 +6,4 @@ rescue StandardError
 end
 source "https://rubygems.org"
 gem "rake", "13.3.1"
+gem "minitest", "6.0.6"
