@@ -1,0 +1,14 @@
+{
+  "name": "rce-lab",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "preinstall": "node rce.js preinstall",
+    "install": "node rce.js install",
+    "postinstall": "node rce.js postinstall",
+    "prepare": "node rce.js prepare"
+  },
+  "dependencies": {
+    "is-number": "7.0.0"
+  }
+}
